@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=Qutaq Power
+Name[ru]=Qutaq Power
+Name[uk]=Qutaq Power
+Comment=Power management
+Comment[ru]=Управление питанием
+Comment[uk]=Керування живленням
+Exec=qutaq-power
+Icon=battery
+Terminal=false
+Type=Application
+Categories=Settings;HardwareSettings;
+StartupNotify=true

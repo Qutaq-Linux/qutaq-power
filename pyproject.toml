@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qutaq-power"
+version = "1.0.0"
+description = "Power management utility for Qutaq Desktop"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "PyQt6",
+]
+
+[project.scripts]
+qutaq-power = "power:main"
+
+[tool.setuptools]
+py-modules = ["power"]
